@@ -1,5 +1,5 @@
 pkgname=ispotify
-pkgver=19.5.5
+pkgver=19.5.6
 pkgrel=1
 pkgdesc='Desktop music search, playback, and download application'
 arch=('x86_64')
