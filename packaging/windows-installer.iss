@@ -1,5 +1,5 @@
 #define AppName "iSpotify"
-#define AppVersion "19.5.6"
+#define AppVersion "19.5.7"
 #define AppPublisher "ISpotify"
 #define AppExeName "ISpotify.exe"
 
